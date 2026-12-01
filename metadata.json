@@ -1,0 +1,6 @@
+{
+  "name": "Beauty Born from Ash — Mapanuepe Lake",
+  "description": "A clean travel blog and visual essay on Mapanuepe Lake in San Marcelino, Zambales by John Cris Carlos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
